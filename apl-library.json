@@ -1,0 +1,20 @@
+{
+  "name": "valora_sdk",
+  "package": "valora-sdk",
+  "version": "1.0.0",
+  "title": "مكتبة valora_sdk — مكتبة valora_sdk للغة APL للغة APL",
+  "description": "مكتبة valora_sdk للغة APL. كلمات عربية للغة APL تلف حزمة valora_sdk.",
+  "entry": "valora_sdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "valora-sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "valora_sdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-valora_sdk"
+}
